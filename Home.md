@@ -6,3 +6,6 @@ Welcome to the DataStorm-Release wiki!
 
 ### Documentation
 * [v1.0.0](https://github.com/EmitLab/DataStorm-Release/wiki/v1.0.0)
+
+### Preferred Citation
+Behrens, Hans Walter, K. Selçuk Candan, Xilun Chen, Ashish Gadkari, Yash Garg, Mao-Lin Li, Xinsheng Li et al. "_**Datastorm-FE: a data-and decision-flow and coordination engine for coupled simulation ensembles.**_" Proceedings of the VLDB Endowment 11, no. 12 (2018): 1906-1909.
